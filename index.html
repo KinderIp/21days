@@ -289,7 +289,7 @@
     #stickman-container {
       position: fixed;
       top: 0;
-      right: max(8px, calc(50% - 450px));
+      right: max(12px, calc(50% - 535px));
       z-index: 80;
       cursor: pointer;
       user-select: none;
@@ -865,7 +865,7 @@
       </svg>`
     };
 
-    let currentY = 4, targetY = 4, currentTilt = 0;
+    let currentY = 72, targetY = 72, currentTilt = 0;
     let lastScrollY = window.scrollY;
     let isPoked = false, currentPoseKey = '', poseIndex = 0;
     let walkFrame = 0, lastWalkTime = 0;
@@ -886,7 +886,7 @@
       const scrollRatio = Math.min(1, sy / maxScroll);
 
       if (sy <= 15) {
-        targetY = 4;
+        targetY = 72;
       } else {
         const minVH = window.innerHeight * 0.18;
         const maxVH = window.innerHeight * 0.58;
