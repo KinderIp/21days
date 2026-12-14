@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>活動條款及免責聲明｜全港21日心情日記挑戰｜I'm Fine | HKU CSRP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFF9F0;
+      --ink: #26463E;
+      --muted: #6C7A75;
+      --pen-blue: #2B59C3;
+      --peach: #FF9B71;
+      --urgent: #E86F51;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Noto Sans TC', sans-serif;
+      line-height: 1.8;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    .hand { font-family: 'LXGW WenKai TC', cursive; }
+    .nw { white-space: nowrap; }
+
+    /* Top Nav Bar */
+    .top-nav {
+      background: #fff;
+      border-bottom: 1px solid #EFE8DC;
+      padding: 10px 18px;
+      position: sticky;
+      top: 0;
+      z-index: 45;
+    }
+    .top-nav-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .nav-brand img {
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+    }
+    .nav-brand-text {
+      font-size: 0.8rem;
+      line-height: 1.25;
+      color: var(--muted);
+    }
+    .nav-brand-text strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+    .nav-link {
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(135deg, var(--peach), #FF7B54);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+      white-space: nowrap;
+      box-shadow: 0 3px 10px rgba(255,123,84,0.25);
+    }
+
+    /* Main Content Card */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 18px 96px;
+    }
+    .page-title {
+      font-size: clamp(1.4rem, 5vw, 1.9rem);
+      margin-bottom: 6px;
+    }
+    .page-sub {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 24px;
+    }
+    .policy-card {
+      background: #fff;
+      border: 1.5px solid #EAE2D6;
+      border-radius: 16px;
+      padding: 24px 22px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.03);
+    }
+    .policy-card h2 {
+      font-size: 1.12rem;
+      color: var(--pen-blue);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .policy-card p, .policy-card li {
+      font-size: 0.92rem;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+    .policy-card ul {
+      padding-left: 20px;
+    }
+    .policy-card li:last-child, .policy-card p:last-child {
+      margin-bottom: 0;
+    }
+    .highlight-box {
+      background: #FFF2B2;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      margin-top: 10px;
+    }
+
+    footer {
+      border-top: 1px solid #E5DDD0;
+      padding-top: 20px;
+      margin-top: 32px;
+      font-size: 0.83rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Floating Urgent Support Button */
+    .urgent-btn {
+      position: fixed;
+      bottom: 18px;
+      right: 16px;
+      z-index: 90;
+      background: var(--urgent);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      box-shadow: 0 6px 16px rgba(232,111,81,0.35);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    @media (max-width: 600px) {
+      .nav-brand-text { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="top-nav">
+    <div class="top-nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="logo-imfine.png" alt="還好 i'm Fine Logo" />
+        <div class="nav-brand-text">
+          <strong>全港21日心情日記挑戰</strong>
+          <span>HKU CSRP | I'm Fine</span>
+        </div>
+      </a>
+      <a href="index.html" class="nav-link">← 返回活動主頁</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1 class="page-title hand">活動條款、私隱政策及免責聲明</h1>
+    <p class="page-sub">主辦機構：香港大學香港賽馬會防止自殺研究中心（HKU CSRP）</p>
+
+    <section class="policy-card">
+      <h2 class="hand">1. 心理健康及服務性質聲明</h2>
+      <p>「I'm Fine」一站式青年情緒支援搜尋平台及「全港21日心情日記挑戰」旨在鼓勵公眾關注日常情緒健康及養成自我關顧習慣，<strong>並非專業醫療、心理診斷、輔導或危機介入服務</strong>。</p>
+      <p>活動期間所寫的心情日記僅供個人自我記錄之用，主辦機構不會逐一審閱或即時回覆日記內容。</p>
+      <div class="highlight-box">
+        🆘 <strong>緊急求助提示：</strong>如閣下正經歷嚴重情緒困擾、精神健康問題或有自傷／自殺念頭，請立即點擊右下角「緊急支援」尋求專業協助，或致電香港撒瑪利亞防止自殺會 24 小時熱線（2389 2222）／社會福利署熱線（2343 2255）。
+      </div>
+    </section>
+
+    <section class="policy-card">
+      <h2 class="hand">2. 活動資格與獎賞發放條款</h2>
+      <ul>
+        <li><strong>日記計算準則：</strong>系統將自動計算有效日記日數（每日上限計 1 篇，每篇須包含至少 25 個有效中文字或英文字母；重複貼上無意義符號或灌水內容將不獲計算）。</li>
+        <li><strong>先到先得名額：</strong>Day 14 餐廳現金券名額（200 名）以系統資料庫完成第 14 篇合資格日記之時間先後為準，先到先得，額滿即止。</li>
+        <li><strong>Threads 終極大獎評選：</strong>參加 Day 21 終極大獎之參加者，須確保其 Threads 帳號於評選期間設為「公開」並正確標籤 <code class="nw">@imfine.hk</code>。嚴禁任何買讚（買 Like）、使用自動化程式或舞弊行為，違者將被取消資格。</li>
+        <li><strong>獎品及第三方品牌聲明：</strong>所有獎品（包括限定紀念品、餐廳現金券及 Apple iPad）均不可兌換現金、退換或轉讓。本活動與 Apple Inc.、壽司郎（Sushiro）、譚仔三哥米線、Instagram 及 Threads 並無任何贊助、背書或合作關係；相關商標及名稱僅作獎品說明之用。</li>
+      </ul>
+    </section>
+
+    <section class="policy-card">
+      <h2 class="hand">3. 用戶生成內容（UGC）責任</h2>
+      <p>參加者於畫板創作並於 Threads 公開分享之畫作及貼文內容純屬個人意見，並不代表主辦機構立場。貼文不得包含色情、暴力、誹謗、歧視、侵犯版權或鼓吹自傷等不當內容，否則主辦機構有權取消其參加資格而不作另行通知。</p>
+    </section>
+
+    <section class="policy-card">
+      <h2 class="hand">4. 個人資料及私隱聲明</h2>
+      <p>參加者於「I'm Fine」平台撰寫之心情日記內容將作嚴格保密處理，不會公開顯示。主辦機構僅會收集參加者之帳戶識別資料、打卡日數紀錄及領獎聯絡方式，作核實得獎資格、通知領獎及活動成效統計（以不記名方式進行整體研究分析）之用。所有個人資料將於活動結束及獎品發放完畢後妥善銷毀，絕不會出售或轉交予無關之第三方。</p>
+    </section>
+
+    <section class="policy-card">
+      <h2 class="hand">5. 網站技術及最終決定權</h2>
+      <p>主辦機構已盡力確保網站及打卡系統正常運作，惟對於因網絡連線中斷、第三方平台（如 Threads / Instagram）系統故障、瀏覽器兼容性或不可抗力因素導致之數據延誤或遺失，主辦機構恕不負責。香港大學香港賽馬會防止自殺研究中心保留隨時修改、暫停或終止本活動及上述條款之權利，如有任何爭議，主辦機構保留最終決定權。</p>
+    </section>
+
+    <footer>
+      <div>
+        <strong><span class="nw">I'm Fine</span> 一站式青年情緒支援搜尋平台</strong><br>
+        主辦：<span class="nw">香港大學香港賽馬會防止自殺研究中心</span> <span class="nw">(HKU CSRP)</span>
+      </div>
+      <div class="nw">
+        IG / Threads：@imfine.hk ｜ 小紅書：@imfinehk
+      </div>
+    </footer>
+  </main>
+
+  <a href="https://dev.imfine.hk/zh-HK/resources" target="_blank" rel="noopener noreferrer" class="urgent-btn">
+    🆘 緊急支援
+  </a>
+
+</body>
+</html>
